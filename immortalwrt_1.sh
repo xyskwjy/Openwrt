@@ -19,7 +19,8 @@
 # echo 'src-git passwall https://github.com/xiaorouji/openwrt-passwall' >>feeds.conf.default
 
 #添加额外非必须软件包
-git clone https://github.com/sirpdboy/luci-app-parentcontrol.git package/diy/luci-app-parentcontrol
+# git clone https://github.com/sirpdboy/luci-app-parentcontrol.git package/diy/luci-app-parentcontrol
+git clone https://github.com/gaobin89/luci-app-timecontrol.git package/diy/luci-app-timecontrol
 git clone https://github.com/timsaya/openwrt-bandix.git package/diy/openwrt-bandix
 git clone https://github.com/timsaya/luci-app-bandix.git package/diy/luci-app-bandix
 git clone https://github.com/sirpdboy/luci-app-poweroffdevice.git package/diy/luci-app-poweroffdevice
